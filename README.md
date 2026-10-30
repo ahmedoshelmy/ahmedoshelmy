@@ -1,7 +1,7 @@
 
 
 <h1 align="center">Ahmed Osama Helmy</h1>
-<h3 align="center">Backend & Cloud Software Engineer · .NET · Azure · AI/LLM Systems</h3>
+<h3 align="center">AI Platform & Backend Engineer · LLM agents, RAG and evals on .NET/Azure + Node · Cairo</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/ahmedoshelmy" target="_blank">
@@ -29,12 +29,14 @@
 
 ### About Me
 
-Software Engineer focused on **backend systems**, **cloud infrastructure**, and **AI/LLM integrations**.  
-Currently working at **Dell Technologies** and finishing an intensive program at **ITI** (Integrated Software Development & Architecture).
+AI platform and backend engineer. I ship LLM features (agents, RAG, tool calling) and the .NET/Azure and Node
+infrastructure that keeps them reliable: CI/CD, evals, health-checked rollback and cost control.
+Software Engineer at **Dell Technologies**; previously **Raisa Energy**; ITI and Cairo University (Computer Engineering) graduate.
 
-- 🏗️ Building real-time services, serverless infrastructure, and AI tooling at Dell
+- 🤖 LangChain/LangGraph test-generation agent for 5+ Dell engineers, Graph RAG over telemetry, a Sentry triage agent at Raisa
+- 🧪 A bilingual (English/Arabic/Franco-Arabic) LLM eval that gates CI: 336 labelled phrases, rules first, 4 free LLM setups compared on accuracy, latency and cost
 - ☁️ Delivered **80% cost reduction** via Azure Container Apps migration at Raisa Energy
-- 🤖 Shipped a Graph RAG system, AI test-generation tool, and LangChain training sessions
+- 🎓 Taught 4 full-day AI workshops (RAG, LangGraph, multi-agent systems) at Dell Summer Academy 2026
 - 🏆 ACPC Finalist 2024 · ECPC Finalist 2023 · LeetCode ~900 · Codeforces ~1200
 - 📜 Microsoft Azure Administrator (AZ-104) · AWS Cloud Practitioner
 
@@ -44,8 +46,10 @@ Currently working at **Dell Technologies** and finishing an intensive program at
 
 - **Lingo**: my personal life OS, used every day. A React web app, a Flutter Android app and a Node/Prisma API over
   ~185 data models. It has natural-language entry over 49 record types with multi-provider LLM fallback, price
-  comparison across ~20 Egyptian shops, and offline-first sync. I build it by directing 3–4 AI coding agents in
-  parallel (~1,500 commits in Oct 2026), with CI/CD to Docker, health-checked rollbacks and written incident runbooks.
+  comparison across ~20 Egyptian shops, and offline-first sync. An offline eval in CI (336 labelled English/Arabic
+  phrases) keeps the AI entry honest. I own the architecture, review and operations and direct 3–4 AI coding agents
+  in parallel (~1,500 commits in Oct 2026), with CI/CD to Docker, health-checked rollbacks and written incident runbooks.
+  Case study: [ahmedoshelmy.me/projects/lingo](https://ahmedoshelmy.me/projects/lingo).
 - **[egypt-price-scraper](https://github.com/ahmedoshelmy/egypt-price-scraper)**: one query, ~20 Egyptian e-commerce
   sites, normalized EGP prices. An open-source TypeScript library and CLI extracted from Lingo, with CI and offline tests.
 
