@@ -31,12 +31,14 @@
 
 AI platform and backend engineer. I ship LLM features (agents, RAG, tool calling) and the .NET/Azure and Node
 infrastructure that keeps them reliable: CI/CD, evals, health-checked rollback and cost control.
+<!-- TODO(Ahmed): same "Present" question as the resume — confirm Dell is ongoing during military service. -->
 Software Engineer at **Dell Technologies**; previously **Raisa Energy**; ITI and Cairo University (Computer Engineering) graduate.
 
 - 🤖 LangChain/LangGraph test-generation agent for 5+ Dell engineers, Graph RAG over telemetry, a Sentry triage agent at Raisa
 - 🧪 A bilingual (English/Arabic/Franco-Arabic) LLM eval that gates CI: 336 labelled phrases, rules first, 4 free LLM setups compared on accuracy, latency and cost
 - ☁️ Delivered **80% cost reduction** via Azure Container Apps migration at Raisa Energy
 - 🎓 Taught 4 full-day AI workshops (RAG, LangGraph, multi-agent systems) at Dell Summer Academy 2026
+<!-- TODO(Ahmed): say what ~900 / ~1200 are (problems solved? rating?) or drop the numbers; a bare "Codeforces ~1200" reads as a rating. -->
 - 🏆 ACPC Finalist 2024 · ECPC Finalist 2023 · LeetCode ~900 · Codeforces ~1200
 - 📜 Microsoft Azure Administrator (AZ-104) · AWS Cloud Practitioner
 
@@ -100,8 +102,3 @@ Software Engineer at **Dell Technologies**; previously **Raisa Energy**; ITI and
   <img src="https://github-readme-stats.vercel.app/api?username=ahmedoshelmy&theme=algolia&show_icons=true&hide_border=true" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com?user=ahmedoshelmy&theme=algolia&hide_border=true" height="165" alt="Streak Stats" />
 </p>
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=ahmedoshelmy.ahmedoshelmy" alt="profile views" />
-</p>
-
