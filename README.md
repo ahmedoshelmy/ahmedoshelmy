@@ -52,7 +52,7 @@ Software Engineer at **Dell Technologies**; previously **Raisa Energy**; ITI and
   phrases) keeps the AI entry honest. I own the architecture, review and operations and direct 3–4 AI coding agents
   in parallel (~1,500 commits in Oct 2026), with CI/CD to Docker, health-checked rollbacks and written incident runbooks.
   Case study: [ahmedoshelmy.me/projects/lingo](https://ahmedoshelmy.me/projects/lingo).
-- **[egypt-price-scraper](https://github.com/ahmedoshelmy/egypt-price-scraper)**: one query, ~20 Egyptian e-commerce
+- **[egypt-price-scraper](https://github.com/ahmedoshelmy/price-watch-eg/tree/main/libs/egypt-price-scraper)**: one query, ~20 Egyptian e-commerce
   sites, normalized EGP prices. An open-source TypeScript library and CLI extracted from Lingo, with CI and offline tests.
 
 ---
